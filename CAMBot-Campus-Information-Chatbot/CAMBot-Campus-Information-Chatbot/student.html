@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAMBot Student Form</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/student.css"></head><body>
+<main>
+<a href="index.html">← Back to chat</a><h1>Student Form</h1>
+<p>Your details are saved only in this browser. They are not sent to the college.</p>
+<form id="student">
+<label>Full name<input name="name" required maxlength="60" autocomplete="name"></label>
+<label>Department<input name="department" required maxlength="40"></label>
+<label>Semester<select name="semester" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<label>Preferred language<select name="language"><option>English</option><option>Hindi</option><option>Hinglish</option></select></label>
+<button class="primary">Save details</button> <button type="button" id="remove">Delete my details</button>
+</form>
+<h2>Subjects</h2><ul id="subjects"></ul>
+<form id="add"><label>Want a new subject? Enter its name<input id="subject" required maxlength="40"></label><button class="primary">Add subject</button></form>
+<p id="status" role="status"></p>
+</main>
+<script src="js/subjects.js"></script><script src="js/student.js"></script></body></html>
