@@ -1,9 +1,0 @@
-<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CAMBot Admin</title><link rel="stylesheet" href="css/style.css"></head><body>
-<main style="padding:24px;overflow:auto;gap:12px;max-width:640px;margin:auto"><h1>CAMBot Admin</h1><p id="overview"></p><h2>Documents</h2>
-<label>Admin token <input id="token" type="password"></label><label>Upload TXT, MD, CSV, JSON or DOCX or PDF <input id="file" type="file" accept=".txt,.md,.csv,.json,.docx,.pdf"></label>
-<button id="refresh">Show documents</button><p id="status" role="status"></p><ul id="docs"></ul><h2>College information</h2>
-<label>Type <select id="kind"><option value="info">Campus topic</option><option value="notice">Notice</option><option value="faq">FAQ</option></select></label>
-<label>Topic (for campus topic) <select id="key"></select></label><input id="title" aria-label="Title" placeholder="Title or question" maxlength="100"><textarea id="text" aria-label="Details" rows="5" placeholder="Verified details" style="border:1px solid var(--line)"></textarea>
-<button id="savec" class="primary">Save information</button><p id="cstatus" role="status"></p><ul id="content"></ul><h2>Recent admin activity</h2><ul id="audit"></ul>
-<a href="index.html" style="color:inherit">Back to chat</a></main>
-<script src="js/knowledge.js"></script><script src="js/admin.js"></script></body></html>
